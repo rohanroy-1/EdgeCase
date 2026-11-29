@@ -1,4 +1,4 @@
-# BreakPoint
+# EdgeCase
 
 Adaptive stress-testing and find-and-fix for ML classifiers.
 
